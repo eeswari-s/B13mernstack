@@ -1,0 +1,158 @@
+1.Loops & Iteration
+ 1.for Loop
+             Runs the code again and again untill the condition becomes false.
+syntax:
+         for(ini;con;inc)
+         {
+            //code 
+         }
+Examples:
+for(let i=1; i<=10; i++);
+{
+console.log("number: " +i);
+}
+----------------------------------------------------------------------------------
+
+while:   
+
+//syntax:
+//while(condition)
+//{code
+//++}
+
+let i=1;
+while(i<=10)
+{
+    console.log("number: " +i);
+    i++;
+}
+
+
+//------------------------------
+
+
+let j=1
+do{
+    console.log("number: " +j);
+    j++
+}
+while(j<=10);
+-----------------------------------------
+Nested for
+
+ for (let i=1; i <= 10; i++)//1 2 3 4 5 6 7 8 9 10
+{
+    for (let j=1; j <= 10; j++)
+    {
+        console.log(  i * j);
+    }
+}
+-------------------------------------------------------
+break and continue
+for (i=1; i<=10; i++)
+{
+    if(i ===7)break;
+    console.log(i);
+}
+
+for (j=1; j<=10; j++)
+{
+    if(j ===7)continue;
+    console.log(i);
+}
+
+for...of
+for...in
+---------------------------------------------------------------------
+2. String
+
+
+//          012345
+let fname="eeswari";
+console.log(fname.length);
+console.log(fname.toUpperCase());
+//                toLowerCase();
+
+
+let msg ="java script is a scripting language, we won't learn about dom now ";
+console.log(msg.includes("functionalities"));
+console.log(msg.includes("we won't learn about dom now "));
+
+
+let lname="eeswari";
+
+console.log(lname.indexOf("s"));
+//---------------------------------------
+//replace
+
+let msg1 ="java script is a scripting language, we won't learn about dom now ";
+
+console.log(msg1.replace("we won't learn" , "we will learn"));
+//-----------------------------------------------------
+//trim()
+
+let msg2 ="            java script is a scripting language, we won't learn about dom now            ";
+console.log(msg2);
+console.log(msg2.trim());
+//---------------------------------------------------
+//template literals
+let words=" everyone";
+console.log("hello" + words);
+console.log(`hello ${words}`);
+--------------------------------------------------------------
+Array nd Array methods:
+let categories= ["MX Player",
+"Sell",
+"Bestsellers",
+"Today's Deals",
+"Mobiles",
+"New Releases",
+"Customer Service",
+"Prime",
+"Electronics",
+"Fashion" ]
+console.log(categories);
+console.log(categories.length);
+console.log(categories[3]);
+//push()//it will add  element end of the array .
+
+// categories.push("Grocery");
+// console.log(categories);
+// //-------------------------------------------
+// //pop()//it will remove end of the array .
+
+// categories.pop();
+// console.log(categories);
+// //--------------------------------------------
+// //shift()//remove at front
+
+// categories.shift();
+// console.log(categories);
+// //--------------------------------------------
+// //unshift()//add at front
+
+// categories.unshift("Grocery");
+// console.log(categories);
+// //--------------------------------------------------------------
+// //indexof()
+// console.log(categories.indexOf("Electronics"));
+// //-------------------------------------------------
+// //slic(start,end )
+
+// console.log(categories.slice(2,5));
+//-----------------------------------
+//splice(start,count)
+
+console.log(categories.splice(2,5));
+console.log(categories);
+----------------------------------------------------
+
+//forEach(()=>{})
+//()=>
+
+let cart = ["a" , "b", "c" , "d"];
+let products = ["e" , "f", "g" , "h"];
+cart.forEach(item =>console.log("price:500" +" "+ item));
+console.log(cart.concat(products));
+console.log(cart.join("+"));
+-------------------------------------

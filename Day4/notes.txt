@@ -1,0 +1,274 @@
+1.//MRF map,educe, filter
+
+   //[1,2]  -input 
+   //creates new array 
+   // it will return original array[3,4]
+
+   let numbers = [1, 2, 3,];
+   let doubled = numbers.map(n => n*2 );
+   console.log(doubled);
+   o/p:
+   [ 2, 4, 6 ]
+   -----------------------------------------------
+   2.filter()
+             it returns a new array 
+             
+let nums =[3, 5, 8, 7, 4, 6, 10, 20, 30, 40, 50,60, 70 ,80];
+let big = nums.filter(n => n > 30);
+console.log(big);
+o/p:
+[ 40, 50, 60, 70, 80 ]
+---------------------------------------------------------
+3.reduce()
+            it wiull return a single array 
+            let nums =[10, 20, 30 ,40];
+let sum = nums.reduce((total ,n)=>total + n, 0);
+console.log(sum);
+------------------------------------------------------------------------------------------------------------------
+
+2.object:
+   let user = {
+             name:"eeswari",
+             age: 22,
+             city:"chennai",
+             ex: 4
+};
+
+console.log(user);//dot
+console.log(user["age"]);   //bracket    
+-------------------------------------------
+added a new property:
+let user = {
+             name:"eeswari",
+             age: 22,
+             city:"chennai",
+             ex: 4
+};
+
+console.log(user);
+console.log(user["age"]);
+user.email = "eeswari@gmail.com";
+console.log(user);
+-----------------------------
+ 3.update:
+ let user = {
+             name:"eeswari",
+             age: 22,
+             city:"chennai",
+             ex: 4
+};
+
+console.log(user);
+console.log(user["age"]);
+user.email = "eeswari@gmail.com";
+console.log(user);
+user.ex =5;
+console.log(user);
+------------------------------------
+4.delete
+       delete user.city;
+console.log(user);
+------------------------------------
+5.object.key()
+console.log(Object.keys(user));
+6.object.values()
+console.log(Object.values(user));
+-------------------------------------
+6.object.entries
+
+for(let [key, value]of Object.entries(user))
+{
+    console.log(key, value);
+}
+----------------------------------------
+7.hasOwnPropert()
+console.log(user.hasOwnProperty("email"));
+
+-------------------------------------
+object.assign()
+object.freeze()
+object.seal()
+-----------------------------
+let user = {
+             name:"eeswari",
+             age: 22,
+             city:"chennai",
+             ex: 4
+};
+
+console.log(user);
+console.log(user["age"]);
+user.email = "eeswari@gmail.com";
+console.log(user);
+user.ex =5;
+console.log(user);
+delete user.city;
+console.log(user);
+console.log(Object.keys(user));
+console.log(Object.values(user));
+
+
+for(let [key, value]of Object.entries(user))
+{
+    console.log(key, value);
+}
+
+console.log(user.hasOwnProperty("email"));
+
+
+let student = 
+             {
+                name:"logesh",
+                marks:
+                {
+                    english:80,
+                    maths:96
+                }
+             };
+
+             console.log(student.marks.maths);
+
+let userA = ' { "name":"nila", "age":22, "city":"chennai"}';
+           console.log(userA);
+
+    let parseData = JSON.parse(userA);
+      console.log(parseData); 
+      
+-------------------------------------------------------------------------------
+3.scope:  
+         variable place 
+
+         global scope
+         function scope
+         block scope
+
+         console.log("scope");
+//function scope 
+
+function test()
+{
+    var y=20;//function scope 
+    console.log(y);//works
+
+}
+test()
+
+
+
+//block let and const
+ 
+ {
+    let a=30;
+
+
+}
+  console.log(a);
+
+{
+    var b=20;//global
+}
+console.log(b);
+--------------------------------------------------------------------------------------------------------
+4.Function:
+           to perform a perticular task 
+           to avoid repetation of work 
+           return: to get the vcalue outside of tha function
+
+
+           types:
+            1.Function Declaration/normal function
+            2.arrow function
+            3.IIFE
+            4.Function Expression
+1.function declaration :
+   syntax:
+            function functionname(){
+            //code
+            }
+            
+//function 
+
+function welcome()
+{
+    console.log("hello");
+}
+welcome();
+
+
+//function with parameters ()
+
+function add(a , b)
+{
+    console.log(a+b);
+}
+add(3,5);
+
+//function with return value
+
+function multiply(c,d)
+{
+    return c * d;
+}
+
+const result = multiply(4,5);
+
+console.log(result);
+
+//---------------------------------------------
+//2.Arrow function
+   const  user = (e, f)=>
+   {
+    return e + f;
+   };
+   console.log(user(3,3));
+   //----------------------------------------
+   //3.IIFE (Imidiately Invoked Function Expression)
+   // syntax: (function(){code})();
+
+   (function()
+{
+    console.log("hello world");
+})();
+//------------------------------------------------------------
+//4.Function Expression
+
+//syntax:  var varname = function(){//code}varname();
+
+
+const greet = function()
+{
+    console.log("Hi, my name is function expression");
+}
+greet();
+----------------------------------------------------------------------------------------
+5.Hoisting:
+             java script moves to the top of the file before running code.
+             but only declarations move, not values.
+             -java scripts reads your code from top to bottom
+             it keeps all the declarations at the top in memory first.
+             example:
+             
+console.log(a);
+const a=10;
+
+
+
+var b;
+ console.log(b);
+ b=20;
+
+hi();//hoisting 
+
+function hi()
+{
+    console.log("welcome");
+}
+
+
+var --          hoisted- we can accesses-undefined
+let--          hoited  -we cant         -error
+const-          hoist   -we cant        -error
+fun      
+declaratiom-    hoisted  -we can ----    o/parameters
+function          not hoit-   -             -
+expression

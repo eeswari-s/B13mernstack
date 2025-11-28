@@ -1,0 +1,203 @@
+1.ES6- (ECMAScript 2015) is a moder vertion of js 
+
+
+ES6 Features:
+   1. let and const 
+   2. Arrow function3.
+   3.Templayte littarls
+   4.Default parameters
+   5.Destructuring
+   6.spead operator
+   7.rest  operator
+   8.promise
+   9.import/export 
+   10.map &set(data strructue)
+   11.for...of
+   
+
+  1.scope 
+  2.let
+  3.const 
+  4.object littarls
+---------------------------------------------------------------------
+2. Eor handling:
+                 catch and control 
+
+            syntax:
+                     try 
+                     {
+                        //code
+                     }
+                     catch(error)
+                     {
+                        //handle errors
+                     }
+                     finally
+                     {
+                        //run(optional)
+                     }
+---------------------------------------------------------------------------------------
+3.spread operator:
+
+                     1.merge
+                    
+        syntax:
+                 ...
+
+    Example:
+    let arr1=[1,2,3,4,5];
+
+let arr2 = [...arr1, 6,7,8,9,10];
+console.log(arr2);
+----------------------------------------------------------------------------------------
+4.rest operator:
+
+syntax: 
+       ...
+
+-------------------------------------------------------------------------------
+5.array destructuring:
+6.object destructuring:
+7.throw
+Example:
+
+
+//array destructuring
+let d = [1,2,3];
+
+let [a,b,e] = d;
+
+ console.log(a,b,e);
+//obj destructurring
+let user = {
+    name:"john",
+    age:24,
+    course:"menstack"
+};
+
+let {fname, age, course}=user;
+
+console.log(fname,age,course);
+ console.table(user);
+ console.count(user);
+ console.info(user);
+
+
+ //throw
+
+ function div(a,b)
+ {
+    if (b === 0)
+    {
+        throw "cannot divide by zero";
+    }
+    return a/b;
+ }
+
+ console.log(div(10,2));//5
+ console.log(div(10,0));//error
+
+-----------------------------------------------------------------------------------
+8. Nullish coalscing:
+
+                 - ?? returns the right value only when the value is null or undefined.
+           
+           syntax:
+                   ??
+            Example:
+                     let count=undefined;
+                    console.log(count ?? 10);
+-----------------------------------------------------------------------------------------
+9.modules
+export:
+        
+export const age=22;
+
+export function b()
+{
+    console.log(age);
+
+}
+b();
+------------------------------------------------------------------------------------
+10.custom eros:
+class Customer extends Error{
+    constructor(message, statusCode){
+    super(message);
+    this.statusCode = statusCode;
+}
+
+}
+function login(user)
+{
+    if(!user)
+    {
+        throw new CusstomError("user not found");
+    }
+}
+
+try 
+{
+    login(null);
+}
+catch (err){
+    console.log("erroe: ",err.message);
+    console.log("status:",err.statusCode);
+
+}
+---------------------------------------------------------------------------------
+task: sets
+-----------------------------------------------------------------------------
+
+11.date
+
+let now = new Date();
+console.log(now);
+
+let d = new Date();
+console.log(d.getFullYear());
+-----------------------------------------------------------------------------
+12. Pure Function :
+
+function multi(a,b)
+{
+    return a*b;
+}
+console.log(multi(2,4));
+console.log(multi(2,4));
+ -------------------------------------------------------------------------
+ 13.immutability:
+ Example:
+     let arr1=[1,2,3,4,5];
+
+let arr2 = [...arr1, 6,7,8,9,10];
+console.log(arr1);
+console.log(arr2);
+
+---------------------------------------------------------------------------------
+14.Functional programming(fp)
+
+         pure function
+         no side effcts 
+         immutability
+         use map,filter,reduce(mrf)
+         function as firrst-class(return function)
+         declarative code (what to do, how to do )
+--------------------------------------------------------------------------------
+13. async await
+
+syntax:
+       async{
+        //code 
+       }
+       await
+       {
+        //code
+       }
+                  
+-----------------------------------------------------------------------------
+api
+fetch
+how to fetch
+        
+

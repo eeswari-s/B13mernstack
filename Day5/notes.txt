@@ -1,0 +1,165 @@
+1.Closures:
+           
+    Example:
+              //outer function 
+function outer(){
+let count = 0;//outerline
+
+//inner function 
+
+function inner()
+{
+    count++;
+    console.log("count value: "+count);
+}
+return inner;
+}
+
+//closure
+
+const counter=outer();
+
+counter();
+counter();
+counter();
+
+const counter2=outer();
+counter2();
+counter2();
+--------------------------------------------------------------------------------------------------------
+2.//lexical
+  
+let a=10;
+//global 
+
+function outer()
+{
+    let b=20;//outer and inner
+
+    function inner()
+    {
+        let c=30;//inner only can access
+        console.log(a);
+        console.log(b);
+        console.log(c);
+    }
+    inner();
+ 
+}
+outer();
+--------------------------------------------------------------------------------------
+3.this
+example:
+         const user = {
+    name:"logesh",
+     show()
+    {
+        console.log(this.name);
+    }
+}
+user.show()
+----------------------------------------------------
+  1.call(),apply(),bind()
+  Example:
+            function greet (city, age){
+    console.log(`Hi ${this.name}, from ${city},age ${age}`);
+}
+const user ={
+    name:"eeswari"
+};
+console.log("call");
+greet.call(user,"chennai",25);
+
+greet.apply(user,["chennai",25]);
+
+const newgreet =greet.bind(user, "chennai", 25);
+newgreet();
+---------------------------------------------------------------------------------------
+4. Synchronous:
+               Synchronous code runs line by line.
+               it will block of the code .
+
+Asynchrronous:
+               Asynchrronous code does not block the code .
+----------------------------------------------------------------------------------------
+5. set time out:
+                milliseconds=1000;
+
+        syntax:
+                setTimeout(()=>{
+                    //code
+                },time);
+ ----------------------------------------   
+    clearTimeout()
+    {
+        const name=setTimeout();
+        clearTimeout(name);
+    }
+----------------------------------------------------------------------------------------
+6.setInterval
+    
+let count=0;
+
+const timer = setInterval(()=>{
+    count++;
+    console.log("count: ",count);
+
+    if(count === 10)
+    {
+        clearInterval(timer);
+        console.log("ended");
+    }
+},3000)
+
+task: increment
+-----------------------------------------------------------------------------------------
+7.callback
+   
+   syntax:   
+   function functionname()
+   {
+    //code
+   
+   callback();
+   }
+   Example:
+  
+function greet(name,callback)
+{
+    console.log("greet");
+    console.log("hello" + name);
+
+    callback();
+}
+
+function aftergreeting(){
+    console.log("callback");
+}
+
+greet("logesh",aftergreeting);
+------------------------------------------------------------------
+8.callback hell
+  look like:
+                callback
+
+                     callback
+
+                         callback
+
+                             callback
+   
+        syntax:
+
+        step1(()=>{
+            step2(()=>{
+                step3(()=>{
+                    step4(()
+                    {
+                        //code
+                    });
+                });
+            });
+        });
+----------------------------------------------------------
+Random (math.random)          
+     

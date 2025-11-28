@@ -1,0 +1,189 @@
+1.Data types:
+        
+        primitive data types
+        non primitive 
+----------------
+1.1 primitive data types
+
+  1.string
+  2.number
+  3.boolean
+  4.null
+  5.undefined
+  6.bigint
+  7.symbol
+-----------------------------------
+//string:
+
+let string ="name";
+console.log(string)
+
+//number
+let number = 12345678910;
+console.log(number);
+
+// boolean  
+//represent  true or false
+let loggedin =true;
+let loggedout =false;
+console.log(loggedin);
+console.log(loggedout);
+
+console.log(5>3);
+console.log(5===5);
+console.log("5"=== 5);
+
+//null
+//intentional empty value 
+let user =null;
+console.log(user);
+
+
+//undefined 
+let x;
+console.log(x);
+console.log(typeof x);
+
+//bigint
+let bigInt =1234567890123456789012345678901234567890n;
+const big = bigInt+2n;
+console.log(bigInt);
+console.log(big);
+console.log(typeof bigInt);
+console.log(typeof big);
+
+//symbol
+let sym1 =Symbol("id");
+let sym2 =Symbol("id");
+console.log(sym1 === sym2);
+console.log(typeof sym1);
+---------------------------------------------------------------------------------------
+2.  Type conversion
+implicit
+console.log("5"+2);//52
+console.log("5"-2);//3
+console.log("10"*2);//20-
+console.log("10"/2);//5
+------------------
+expplicit
+let str="12345";
+let num =Number(str);
+console.log(num);
+console.log(num,typeof num);
+
+
+let n=456;
+let s1=String(n);
+let s2=n.toString();
+console.log(s1,typeof s1);
+console.log(s2,typeof s2);
+---------------------------------------------------------------------------
+3.operators
+//1.Arithmatic Operations
+//addition
+console.log(2+3);//5
+ console.log(10-5);//5
+    console.log(4*5); //20  
+    console.log(20/4);//5
+    console.log(10 % 3);//3.333
+
+    console.log(2 ** 3);//8
+
+    console.log(10% 2 ===0);
+------------------------
+//assignment operator
+
+//= , += , -=, *= , /= , %= , **=
+
+let a=5;
+a +=3;//a=a+3
+
+console.log(a); //8
+
+let b=10;
+b -=4;//b=b-4
+console.log(b); //6
+--------------------------------------------------------
+//comparison operator 
+
+
+//== ,=== ,!=, !==, >, <, >=, <=
+
+
+let a=5;
+let b="5";
+console.log(a==b); 
+console.log(a===b);
+console.log(a!==b); 
+console.log(a!=b); 
+console.log(a>b);
+console.log(a<b);
+console.log(a>=b);
+console.log(a<=b);
+----------------------------------------------------------
+//logical operator 
+
+
+// && (AND) operator, || (OR) operator, ! (NOT) operator
+
+// console.log(!true);
+// console.log(!false); 
+// console.log(!0);
+// console.log(!1);
+
+
+let age=25;
+console.log(age >=18  &&  age <= 35); // true if both conditions are true
+
+console.log(age >= 18 || age <= 35); // true if at least one condition is true
+\-----------------------------
+    //ternary operator
+//syntax:  condition ? code 1 : code 2;
+    let result= (mark>=45) ? "Pass" : "Fail";
+    console.log(result);
+---------------------------------------------------------------
+4. Conditional statements 
+
+if
+if else
+else if,
+nested if 
+if:    
+if checks one condition
+if the the condition is true , the code inside will run .
+if its false js will skip that block .
+examples:
+let age = 16;
+if(age >=18)
+{
+    console.log("You are eligible to vote.");
+}
+-------------------
+if else//if else 
+let mark=60;
+    if (mark>= 45)
+    {
+        console.log("Pass");
+    }
+    else 
+    {
+        console.log("Fail");
+    }
+    ----------------------------
+    nested id
+
+let age = 25;
+let country ="Usa";
+
+if(age>=18)
+{
+    if(country==="india")
+    {
+        console.log("You are eligible to vote");
+    }
+    else
+    {
+        console.log("You are not eligible to vote");
+    }
+}
+--------------------------------------------

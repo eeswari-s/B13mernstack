@@ -1,0 +1,22 @@
+API;(Application Programming Inteface)
+       
+            -It takes a request from one system, processes it, and returns a response from another system.
+
+    How API Works :
+           -client sends a request
+           -API receives the request
+           -API Cumunicates with server
+           -Server processes it
+           -server sends the data back to API.
+           -API returns the response to the client.
+
+    HTTP Methods:
+
+        GET- Retrive data
+        POST-Send/create data
+        PUT-fully update data 
+        PATCH-partially update data 
+        DELETE-Remove data 
+----------------------------------
+HTTP-Hyper Text Transfer Protocol
+HTTPs-Hyper Text Transfer Protocol security.
