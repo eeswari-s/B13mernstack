@@ -1,5 +1,7 @@
 1.Closures:
-           
+          A closure is a function that can remember variables from its outer function.
+          Even after the outer function finishes, the inner function can still use those values.
+         Closures are used for data protection and private variables. 
     Example:
               //outer function 
 function outer(){
@@ -28,7 +30,9 @@ counter2();
 counter2();
 --------------------------------------------------------------------------------------------------------
 2.//lexical
-  
+              Lexical scope means scope is decided by where the code is written.
+              An inner function can access variables of its outer function.
+             But the outer function cannot access inner function variables.
 let a=10;
 //global 
 
@@ -49,6 +53,9 @@ function outer()
 outer();
 --------------------------------------------------------------------------------------
 3.this
+         - this refers to the current object that is using the code.
+         - Its value changes based on how the function is called.
+          - In arrow functions, this does not change — it uses the outer scope’s this.
 example:
          const user = {
     name:"logesh",
@@ -60,6 +67,9 @@ example:
 user.show()
 ----------------------------------------------------
   1.call(),apply(),bind()
+                call() is used to call a function immediately with arguments passed one by one.
+               apply() is also used to call a function immediately, but arguments are passed as an array.
+               bind() does not call the function immediately; it returns a new function with fixed this value.
   Example:
             function greet (city, age){
     console.log(`Hi ${this.name}, from ${city},age ${age}`);
@@ -83,6 +93,9 @@ Asynchrronous:
                Asynchrronous code does not block the code .
 ----------------------------------------------------------------------------------------
 5. set time out:
+                 setTimeout() is used to run a function after a fixed time delay.
+                 The time is given in milliseconds (1000 ms = 1 second).
+                  It runs the code only once after the delay.
                 milliseconds=1000;
 
         syntax:
@@ -114,7 +127,9 @@ const timer = setInterval(()=>{
 task: increment
 -----------------------------------------------------------------------------------------
 7.callback
-   
+            A callback is a function that is passed as an argument to another function.
+           It runs after the first function finishes its work.
+            Callbacks are mostly used in asynchronous code like setTimeout and API calls.
    syntax:   
    function functionname()
    {
@@ -139,6 +154,9 @@ function aftergreeting(){
 greet("logesh",aftergreeting);
 ------------------------------------------------------------------
 8.callback hell
+                 Callback hell happens when many callbacks are nested inside each other, making the code look messy.
+                 It becomes hard to read, write, and debug.
+                  Promises and async/await are used to avoid callback hell and make code cleaner.
   look like:
                 callback
 

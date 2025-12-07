@@ -1,4 +1,7 @@
 1.Loops & Iteration
+          A loop is used to run the same code again and again.
+         It saves time and reduces repeated code.
+         Common loops are for, while, and do-while.
  1.for Loop
              Runs the code again and again untill the condition becomes false.
 syntax:
@@ -14,7 +17,9 @@ console.log("number: " +i);
 ----------------------------------------------------------------------------------
 
 while:   
-
+         -while loop is used to run code as long as the condition is true.
+        - First it checks the condition, then only the code runs.
+        - When the condition becomes false, the loop will stop.
 //syntax:
 //while(condition)
 //{code
@@ -39,6 +44,9 @@ do{
 while(j<=10);
 -----------------------------------------
 Nested for
+                -Nested for loop means one for loop inside another for loop.
+                -The inner loop runs fully for each turn of the outer loop.
+                 -It is mostly used for patterns, tables, and multi-dimensional arrays. 💻✨
 
  for (let i=1; i <= 10; i++)//1 2 3 4 5 6 7 8 9 10
 {
@@ -49,6 +57,9 @@ Nested for
 }
 -------------------------------------------------------
 break and continue
+              -break is used to stop the loop completely.
+             -continue is used to skip the current step and move to the next loop round.
+              -Both are used inside loops to control the flow.
 for (i=1; i<=10; i++)
 {
     if(i ===7)break;
@@ -101,6 +112,10 @@ console.log("hello" + words);
 console.log(`hello ${words}`);
 --------------------------------------------------------------
 Array nd Array methods:
+           -Array is a data structure used to store multiple values in a single variable.
+           -Values inside an array are stored in index positions (0,1,2…).
+           -Arrays can store any data type (numbers, strings, objects, functions).
+
 let categories= ["MX Player",
 "Sell",
 "Bestsellers",

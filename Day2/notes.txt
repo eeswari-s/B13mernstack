@@ -1,5 +1,6 @@
 1.Data types:
-        
+          A data type tells JavaScript what kind of value a variable is storing   
+
         primitive data types
         non primitive 
 ----------------
@@ -59,7 +60,8 @@ console.log(sym1 === sym2);
 console.log(typeof sym1);
 ---------------------------------------------------------------------------------------
 2.  Type conversion
-implicit
+implicit:
+ JavaScript itself automatically converts types.\
 console.log("5"+2);//52
 console.log("5"-2);//3
 console.log("10"*2);//20-
@@ -79,6 +81,9 @@ console.log(s1,typeof s1);
 console.log(s2,typeof s2);
 ---------------------------------------------------------------------------
 3.operators
+              -An operator is a symbol used to perform actions on values.
+              -It helps JavaScript do math, compare values, assign values, or make decisions.
+               -Example: +, -, ==, &&, = — all are operators.
 //1.Arithmatic Operations
 //addition
 console.log(2+3);//5
@@ -143,7 +148,9 @@ console.log(age >= 18 || age <= 35); // true if at least one condition is true
     console.log(result);
 ---------------------------------------------------------------
 4. Conditional statements 
-
+                   Conditional statements are used to take decisions in JavaScript.
+                   They run different code based on true or false condition.
+                   Common types are if, else if, and else.
 if
 if else
 else if,
@@ -160,6 +167,9 @@ if(age >=18)
 }
 -------------------
 if else//if else 
+                if else is used to check a condition and make a decision.
+               If the condition is true, if block will run.
+               If the condition is false, else block will run.
 let mark=60;
     if (mark>= 45)
     {
@@ -170,7 +180,7 @@ let mark=60;
         console.log("Fail");
     }
     ----------------------------
-    nested id
+    nested if
 
 let age = 25;
 let country ="Usa";

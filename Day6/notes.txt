@@ -1,4 +1,7 @@
 1.Math.floor 
+            Math.floor() is used to round a number down to the nearest whole number.
+           It always gives the smallest integer value of a decimal number.
+         Example: Math.floor(4.9) gives 4.
     const randomnum =Math.floor(Math.random()*10);
 console.log(randomnum);
 
@@ -17,7 +20,9 @@ console.log("math",+ a);
 
 --------------------------------------------------------------------------------------------------------------
 2.Promise:
-             
+                A Promise is used to handle future results in JavaScript.
+                 It can be in three states: pending, fulfilled, or rejected.
+                  It helps to write clean asynchronous code instead of callback hell.  
         syntax:
                      var varname = new promise((resolve,reject));    
 
@@ -41,7 +46,9 @@ Example:
 console.log(a);
 ------------------------------------------------------------------------
 3.promiseall,.then,.catch
-
+                       Promise.all() is used to run many promises at the same time.
+                        It returns the result only when all promises are successful.
+                         If one promise fails, the whole Promise.all() fails. 
 var a1= new Promise((resolve,reject) =>
 {
     if(5>0)
@@ -87,7 +94,9 @@ Promise.all([a1,a2,a3]).then((result)=>{
     });
 ------------------------------------------------------------------------------------------------------------
 4.promise chaining
-
+                    Promise chaining means connecting multiple .then() methods together.
+                    The output of one .then() is passed to the next .then().
+                     It is used to do asynchronous tasks step by step in order.
 
 promise()
 .then(promise2)
@@ -143,7 +152,9 @@ step1()
 -----------------------------------------------------------------------
 
 5.prototype,inherits
-
+                    Prototype is a way to share properties and methods between objects in JavaScript.
+                    Inheritance means one object can use the features of another object.
+                    JavaScript uses prototypes to achieve inheritance.
 //step1: parent
 function Person(name, age)
 {

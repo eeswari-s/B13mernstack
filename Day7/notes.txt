@@ -1,5 +1,7 @@
 1.ES6- (ECMAScript 2015) is a moder vertion of js 
-
+                               ES6 (ES2015) added new features to make JavaScript more powerful and easy.
+                                Main features are let, const, arrow functions, classes, and promises.
+                              It helps to write clean, short, and modern JavaScript code.
 
 ES6 Features:
    1. let and const 
@@ -20,7 +22,10 @@ ES6 Features:
   3.const 
   4.object littarls
 ---------------------------------------------------------------------
-2. Eor handling:
+2. Error handling:
+                  Error handling is used to catch and manage mistakes in the code.
+                  JavaScript uses try, catch, and finally to handle errors safely.
+                  It prevents the program from stopping suddenly and lets you show a safe message.
                  catch and control 
 
             syntax:
@@ -38,7 +43,9 @@ ES6 Features:
                      }
 ---------------------------------------------------------------------------------------
 3.spread operator:
-
+                   The spread operator (...) is used to copy or expand values from an array or object.
+                   It helps to combine arrays or objects easily.
+                   It makes the code short and clean.
                      1.merge
                     
         syntax:
@@ -51,7 +58,9 @@ let arr2 = [...arr1, 6,7,8,9,10];
 console.log(arr2);
 ----------------------------------------------------------------------------------------
 4.rest operator:
-
+                   The rest operator (...) collects multiple values into a single array.
+                   It is used in functions to handle unlimited arguments.
+                   It helps to write flexible and clean functions.
 syntax: 
        ...
 
@@ -63,6 +72,9 @@ Example:
 
 
 //array destructuring
+         Array destructuring is a shortcut to take values from an array and store them in variables.
+           It makes the code simple by avoiding indexing like arr[0], arr[1].
+  
 let d = [1,2,3];
 
 let [a,b,e] = d;
@@ -109,6 +121,9 @@ console.log(fname,age,course);
                     console.log(count ?? 10);
 -----------------------------------------------------------------------------------------
 9.modules
+            Modules are used to split code into separate files.
+            They help to reuse code using export and import.
+             Modules make the code clean, organized, and easy to manage.
 export:
         
 export const age=22;
@@ -120,7 +135,10 @@ export function b()
 }
 b();
 ------------------------------------------------------------------------------------
-10.custom eros:
+10.custom erros:
+             Custom errors are errors you create yourself to give clearer messages.
+            They help you explain exactly what went wrong in your code.
+              You can create one using throw new Error("Your message").
 class Customer extends Error{
     constructor(message, statusCode){
     super(message);
@@ -158,7 +176,9 @@ let d = new Date();
 console.log(d.getFullYear());
 -----------------------------------------------------------------------------
 12. Pure Function :
-
+                    A pure function always gives the same output for the same input.
+                   It does not change any outside variable (no side effects).
+                   Pure functions are easy to test, debug, and reuse.
 function multi(a,b)
 {
     return a*b;
@@ -167,6 +187,9 @@ console.log(multi(2,4));
 console.log(multi(2,4));
  -------------------------------------------------------------------------
  13.immutability:
+              Immutability means a value cannot be changed directly.
+              Instead of modifying the original data, you create a new copy.
+              It helps avoid bugs and makes code safe and predictable.
  Example:
      let arr1=[1,2,3,4,5];
 
@@ -176,7 +199,9 @@ console.log(arr2);
 
 ---------------------------------------------------------------------------------
 14.Functional programming(fp)
-
+                      Functional programming is a way of writing code using functions.
+                     It avoids changing data and focuses on pure functions and immutability.
+                     It makes the code clean, safe, and easy to test.
          pure function
          no side effcts 
          immutability
@@ -185,7 +210,9 @@ console.log(arr2);
          declarative code (what to do, how to do )
 --------------------------------------------------------------------------------
 13. async await
-
+                async / await is used to handle asynchronous code in a simple way.
+                async makes a function return a promise, and await waits for the result.
+               It makes the code look like normal step-by-step code instead of callbacks.
 syntax:
        async{
         //code 

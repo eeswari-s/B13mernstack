@@ -1,4 +1,28 @@
-variables
-            var 
-            let 
-            const 
+JavaScript:
+            1.JavaScript is a programming language used to add behaviour and actions to webpages.
+            2.It helps webpages interact with users.
+            3.It can run both in the browser and server.
+            4.JavaScript is the core language of web development, working together with HTML (structure) and CSS (design).
+
+how js work
+            JavaScript reads your code line by line and decides what to do 
+                   
+                         logic, 
+                         calculations, 
+                         actions
+           It controls the webpage by changing HTML, CSS, and handling user actions like clicks or typing.
+
+-----------------------------------------------------------------------------------------------------------------------------------
+1.variables:
+              A variable is a container that stores a value.
+             Like a small box where you keep data (name, number, message, etc).    
+    syntax:
+             var
+             let variableName = value;
+             const
+    example:
+                let name = "john";
+                let age = 22;
+
+               console.log(name);
+                console.log(age);    

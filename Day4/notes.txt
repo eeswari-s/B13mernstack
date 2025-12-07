@@ -10,7 +10,10 @@
    o/p:
    [ 2, 4, 6 ]
    -----------------------------------------------
-   2.filter()
+   2.filter():
+             filter() creates a new array containing only the elements that pass a given condition.
+It does not modify the original array.
+It is mainly used to remove unwanted values or pick only matching items (ex: numbers > 10).
              it returns a new array 
              
 let nums =[3, 5, 8, 7, 4, 6, 10, 20, 30, 40, 50,60, 70 ,80];
@@ -20,6 +23,9 @@ o/p:
 [ 40, 50, 60, 70, 80 ]
 ---------------------------------------------------------
 3.reduce()
+             reduce() processes the array from left to right and reduces all values into a single output (like total, average, max, etc.).
+It uses a callback function with an accumulator to carry the result across iterations.
+It is mainly used for calculations such as sum, product, counting, and data aggregation.
             it wiull return a single array 
             let nums =[10, 20, 30 ,40];
 let sum = nums.reduce((total ,n)=>total + n, 0);
@@ -136,7 +142,10 @@ let userA = ' { "name":"nila", "age":22, "city":"chennai"}';
       
 -------------------------------------------------------------------------------
 3.scope:  
-         variable place 
+          -Scope means the area where a variable can be accessed.
+          -JavaScript has global scope and local (block/function) scope.
+          -Variables can only be used inside the scope where they are declared.
+            variable place 
 
          global scope
          function scope
@@ -170,6 +179,7 @@ test()
 console.log(b);
 --------------------------------------------------------------------------------------------------------
 4.Function:
+             
            to perform a perticular task 
            to avoid repetation of work 
            return: to get the vcalue outside of tha function
@@ -216,6 +226,9 @@ console.log(result);
 
 //---------------------------------------------
 //2.Arrow function
+         Arrow function is a short and simple way to write a function.
+         It uses the => (arrow) symbol.
+        It makes the code clean and easy to read.
    const  user = (e, f)=>
    {
     return e + f;
@@ -231,6 +244,9 @@ console.log(result);
 })();
 //------------------------------------------------------------
 //4.Function Expression
+               Function expression means storing a function inside a variable.
+                 The function can be used only after it is created.
+                 It is mostly used in events and callbacks.
 
 //syntax:  var varname = function(){//code}varname();
 

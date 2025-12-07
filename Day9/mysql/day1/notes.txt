@@ -1,0 +1,10 @@
+1. create database:
+2. show databses
+3.use database
+4.create table
+5. describe
+6.alter table users add email varchar(20);
+7.alter table users drop column email;
+8. rename table users to details;
+9.drop table deatails;
+10.show tables;
