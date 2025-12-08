@@ -1,0 +1,112 @@
+
+
+
+1. cteate database:
+            use dbname
+2.show databses
+           show databses
+3.create collection
+          createCollection("student")
+4.show collections
+           show collections
+5.insertone:
+            db.students.insertOne({ name: "john", age:25})
+6.insert many data:
+
+
+
+
+
+
+
+--------------------------------------------------------------------------
+2.comparison operator:
+ 1. $eq-equal to (matches exact value)
+
+ product price=20000
+
+ Query:
+        db.products.find({price: {$eq:20000}})
+-----------------------------------------------------
+2.$ne-not equal to 
+     not equal to=20000
+
+Query:
+        db.products.find({price: {$ne:20000}})
+--------------------------------------------------------
+3.gt-greaterthan
+   
+   query:
+               db.products.find({price: {$gt:20000}})
+---------------------------------------------------------
+4.$gte
+5.$lt
+6.lte
+---------------------------------------------------------
+$in -  match values inside array 
+
+ products having price 20k to 50k
+
+ query:
+          db.products.find({price: {in: [2000,50000]}})
+------------------------------------------------------
+task: $nin-not in
+---------------------------------------------------------------------------------------------------
+3. logical opertaor:
+    
+1. and 
+    
+     A    B     A&B
+     0    0      0
+     0    1      0
+     1    0      0
+     1    1      1
+
+
+
+        A    B     A or B
+        0    0      0
+        0    1      1
+        1    0      1
+        1    1      1
+
+
+
+        A    B     A nor B
+        0    0      1
+        0    1      0
+        1    0      0
+        1    1      0
+
+
+        A      notA
+        0       1
+        1       0
+------------------------------------------------------------------------------
+1. $and
+          
+query:
+         db.products.find({
+            $and[
+                { price:{ $gt:20000 }},
+                { stock: { $lt:20 }}
+            ]
+         })
+-----------------------------------------------------
+2.or
+3.nor
+4.not
+query:
+       db.products.find({price:{$not{$gt:5000}}})
+--------------------------------------------------------------------
+4.element opertaor:
+             
+1.$exists:
+
+query:
+       db.products.find({stock:{$exists:true}})
+---------------------------------------------------------------
+2.type operator:
+
+query:
+       db.products.find({name: {$type:"string"}})
