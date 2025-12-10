@@ -1,0 +1,177 @@
+1. Evaluation operators:
+
+
+1.$expr -Expression
+      Allows you to aggregation expression inside a normal query.
+
+query:
+        db.products.find
+
+
+--------------------------------------------------------------
+
+1. ARRAY OPERATORS
+  
+ 
+$all – ALL Elements Match
+
+$all → Match ALL given values inside an array
+Checks whether an array contains all the specified values.
+query:
+
+db.products.insertMany([
+  { name: "Laptop", tags: ["electronics", "device", "work"] },
+  { name: "Mobile", tags: ["electronics", "phone"] },
+  { name: "Watch", tags: ["fashion", "device"] },
+  { name: "Tablet", tags: ["electronics", "device"] }
+])
+
+query2:
+        db.products.find({ tags: { $all: ["electronics", "device"] } })
+
+
+output:
+        { name: "Laptop", tags: ["electronics", "device", "work"] }
+{ name: "Tablet", tags: ["electronics", "device"] }
+===============================================================================
+ 2. $elemMatch – ELEMENT MATCH
+      $elemMatch → Match a specific element inside an array of objects
+      Checks whether at least one object inside an array satisfies multiple conditions.
+
+query:
+            db.products.insertMany([
+             { 
+               name: "Laptop",
+           reviews: [
+             { rating: 5, user: "A" },
+              { rating: 3, user: "B" }
+             ]
+               },
+               {
+               name: "Watch",
+              reviews: [
+              { rating: 4, user: "C" },
+              { rating: 2, user: "D" }
+            ]
+         }
+     ])
+
+     query2:
+             db.products.find({
+  reviews: { $elemMatch: { rating: { $gte: 4 } } }
+})
+===============================================================================
+3. $size – ARRAY SIZE
+  $size → Match array length
+  Finds documents where an array has a specific number of elements. 
+
+  query1:
+         db.products.insertMany([
+  { name: "Laptop", tags: ["electronics", "device", "work"] },
+  { name: "Mobile", tags: ["electronics", "phone"] },
+  { name: "Watch", tags: ["fashion", "device"] }
+])
+
+query2:
+        db.products.find({ tags: { $size: 2 } })
+output:
+        { name: "Mobile", tags: ["electronics", "phone"] }
+{ name: "Watch", tags: ["fashion", "device"] }
+-------------------------------------------------------------------------------------------------------------------------------
+
+7. UPDATE OPERATORS
+
+1. $set — SET (Set a new value)
+     Use: Replace/create a field with a new value.
+
+    Query:
+           db.products.updateOne({ name: "Laptop" }, { $set: { price: 60000 } })
+   output:
+           Laptop price updated to 60000
+---------------------------------------------------------------------------
+2.$unset — UNSET (Remove a field)
+   Use: Deletes a field from the document.
+Query:
+     db.products.updateOne({ name: "Laptop" }, { $unset: { stock: "" } })
+-----------------------------------------------------------------------------
+3.$inc — INCREMENT (Add/Subtract number)
+   Use: Increase / decrease numeric value.
+
+Query:
+       db.products.updateOne({ name: "Mobile" }, { $inc: { stock: 5 } })
+-------------------------------------------------------------------------
+4.$mul — MULTIPLY (Multiply a value)
+       Use: Multiply a number field.
+  Query:
+         db.products.updateOne({ name: "Watch" }, { $mul: { price: 2 } })
+
+    output:
+           price changed 5000 → 10000
+--------------------------------------------------------------------------
+5.$min — MINIMUM (Keep minimum value)
+    Use: Updates only if new value is smaller.
+
+Query:
+         db.products.updateOne({ name: "Tablet" }, { $min: { price: 25000 } })
+output:
+         price updated 30000 → 25000
+-------------------------------------------------------------------
+6.$max — MAXIMUM (Keep maximum value)
+  Use: Updates only if new value is greater.
+
+Query:
+      db.products.updateOne({ name: "Tablet" }, { $max: { stock: 20 } })
+output:
+      stock updated 15 → 20
+-------------------------------------------------------------------------
+7.$rename — RENAME (Rename a field)
+   Use: Change field name.
+
+Query:
+      db.products.updateOne({ name: "PC" }, { $rename: { stock: "quantity" } })
+output:
+      "stock" renamed to "quantity"
+-------------------------------------------------------------------------------------
+8.$currentDate — CURRENT DATE (Set field to current date)
+     Use: Auto-store today's date/time.
+query:
+       db.products.updateOne({ name: "Laptop" }, { $currentDate: { updatedAt: true } })
+
+Output:
+         updatedAt: <today's date>
+-------------------------------------------------------------------------------------
+9.$push — PUSH (Add value into array)
+    Use: Insert value at end of array.
+Query: 
+        db.products.updateOne({ name: "Laptop" }, { $push: { tags: "Electronics" } })
+Output:
+        tags: ["Electronics"]
+-------------------------------------------------------------------------------------
+10.$pull — PULL (Remove matching value from array)
+      Use: Remove a specific value.
+Query:
+        db.products.updateOne({ name: "Laptop" }, { $pull: { tags: "Electronics" } })
+
+Output:
+        []
+-------------------------------------------------------------------------------------
+11.$addToSet — ADD TO SET (Add only if not exists)
+     Use: Avoid duplicates in array.
+Query:
+        db.products.updateOne({ name: "Laptop" }, { $addToSet: { tags: "Sale" } })
+output:
+        tags: ["Sale"]
+------------------------------------------------------------------------------------
+12.$each — EACH (Apply multiple pushes)
+     Use: Insert multiple items in array at once.
+Query
+       db.products.updateOne(
+      { name: "Laptop" },
+       { $push: { tags: { $each: ["New", "TopProduct"] } } }
+     )  
+
+Output:
+         tags: ["Sale", "New", "TopProduct"]
+----------------------------------------------------------------------------
+
+
