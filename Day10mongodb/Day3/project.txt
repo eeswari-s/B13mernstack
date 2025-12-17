@@ -1,0 +1,118 @@
+step 1: ceate a databse name as hospitalDB
+
+query:
+        use hospitalDB
+--------------------------------------------------
+step 2: create all collections
+
+query
+       db.createCollection("patients")
+       db.createCollection("doctors")
+       db.createCollection("appointments")
+       db.createCollection("medical_records")
+      db.createCollection("departments")
+      db.createCollection("staff")
+       db.createCollection("billing")
+       db.createCollection("rooms")
+      db.createCollection("prescription")
+      db.createCollection("lab_tests")
+-------------------------------------------------------
+step3:insert sample data 
+
+query:
+        [
+  {
+    "id": 1,
+    "name": "Arun",
+    "age": 45,
+    "phone": 9876543210,
+    "email": "arun@gmail.com",
+    "diseases": ["Bp"],
+    "admitted": true
+  },
+  {
+    "id": 2,
+    "name": "Priya",
+    "age": 32,
+    "phone": 9865321470,
+    "email": "priya@mail.com",
+    "diseases": ["Diabetes"],
+    "admitted": false
+  },
+  {
+    "id": 3,
+    "name": "Karthik",
+    "age": 29,
+    "phone": 9898989898,
+    "email": "karthik@gmail.com",
+    "diseases": ["Fever"],
+    "admitted": true
+  },
+  {
+    "id": 4,
+    "name": "Meena",
+    "age": 55,
+    "phone": 9123456780,
+    "email": "meena@mail.com",
+    "diseases": ["Asthma"],
+    "admitted": false
+  },
+  {
+    "id": 5,
+    "name": "Suresh",
+    "age": 41,
+    "phone": 9090909090,
+    "email": "suresh@gmail.com",
+    "diseases": ["Cholesterol"],
+    "admitted": true
+  },
+  {
+    "id": 6,
+    "name": "Latha",
+    "age": 37,
+    "phone": 9812345678,
+    "email": "latha@mail.com",
+    "diseases": ["Thyroid"],
+    "admitted": false
+  },
+  {
+    "id": 7,
+    "name": "Rajesh",
+    "age": 50,
+    "phone": 9876123456,
+    "email": "rajesh@gmail.com",
+    "diseases": ["Migraine"],
+    "admitted": true
+  },
+  {
+    "id": 8,
+    "name": "Divya",
+    "age": 27,
+    "phone": 9000011122,
+    "email": "divya@mail.com",
+    "diseases": ["Allergy"],
+    "admitted": false
+  },
+  {
+    "id": 9,
+    "name": "Manoj",
+    "age": 60,
+    "phone": 9123123123,
+    "email": "manoj@gmail.com",
+    "diseases": ["Arthritis"],
+    "admitted": true
+  },
+  {
+    "id": 10,
+    "name": "Sneha",
+    "age": 33,
+    "phone": 9955443322,
+    "email": "sneha@mail.com",
+    "diseases": ["Fever", "Cold"],
+    "admitted": false
+  }
+]
+---------------------------------------------------------------
+step3: staff
+
+{}

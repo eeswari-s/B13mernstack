@@ -1,0 +1,20 @@
+nodejs
+
+mern-node,e-express
+
+import express from express
+
+const express = equie("express");
+
+-------------------------------------------------------
+
+status code :
+
+200-sucess
+201-created
+400-user mistake
+401-login
+403-no ppermission
+404-path cant get
+500-server error
+-----------------------------------------------------
